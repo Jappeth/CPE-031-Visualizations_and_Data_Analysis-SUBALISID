@@ -1,2 +1,10 @@
-# CPE-031-Visualizations_and_Data_Analysis-SUBALISID
-Repository for Visualizations and Data Analysis
+# 🔭 Visualizations and Data Analysis - Course Works
+**GREETINGS!** 
+This repository is a compilation of my coursework, projects, and exploration in **Data Analysis** and **Data Visualization**.
+
+## 📘Contents
+...🍃
+
+## ✍️ Author
+* Jappeth Royce Subalisid
+* Computer Engineering Student - Technological Institute of the Philippines Q.C.
